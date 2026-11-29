@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ecobazar</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="responsive.css"></head>
+<body>
+<header>
+ <div class="topbar"><div class="container d-flex justify-content-between"><span>📍 Store Location: Lincoln- 344, Illinois, Chicago, USA</span><span>Eng ⌄ &nbsp; USD ⌄ &nbsp; | &nbsp; Sign in / Sign Up</span></div></div>
+ <div class="container py-3 d-flex align-items-center justify-content-between gap-3">
+  <a href="#" class="logo">🌿 Ecobazar</a>
+  <form class="search d-none d-md-flex"><input placeholder="Search" aria-label="Search"><button type="button">Search</button></form>
+  <div class="d-flex align-items-center gap-3"><span class="fs-5">♡</span><span class="cart small">🛍 <small>Shopping cart:<br><b>$57.00</b></small></span></div>
+ </div>
+ <nav class="navbar navbar-expand-lg navbar-dark nav-dark"><div class="container">
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse justify-content-between" id="nav">
+   <ul class="navbar-nav"><li class="nav-item"><a class="nav-link active" href="#">Home ⌄</a></li><li class="nav-item"><a class="nav-link" href="#">Shop ⌄</a></li><li class="nav-item"><a class="nav-link" href="#">Pages ⌄</a></li><li class="nav-item"><a class="nav-link" href="#">Blog ⌄</a></li><li class="nav-item"><a class="nav-link" href="#">About Us</a></li><li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li></ul>
+   <span class="text-white small">📞 (219) 555-0114</span></div></div></nav>
+</header>
+<main>
+<section class="container hero-wrap">
+ <div id="heroSlider" class="carousel slide hero" data-bs-ride="carousel">
+  <div class="carousel-inner">
+   <div class="carousel-item active"><div class="row align-items-center g-0 hero-row">
+    <div class="col-lg-6 hero-text"><small class="green text-uppercase">Welcome to Shopery</small><h1>Fresh &amp; Healthy Organic Food</h1><p class="sale">Sale up to <b class="orange">30% OFF</b></p><p class="muted small">Free shipping on all your order. we deliver, you enjoy</p><a href="#" class="btn-green">Shop now →</a></div>
+    <div class="col-lg-6 text-center"><img src="images/hero.jpg" class="img-fluid" alt="Fresh vegetables"></div></div></div>
+   <div class="carousel-item"><div class="row align-items-center g-0 hero-row"><div class="col-lg-6 hero-text"><small class="green text-uppercase">Welcome to Shopery</small><h1>Fresh &amp; Healthy Organic Food</h1><a href="#" class="btn-green">Shop now →</a></div><div class="col-lg-6 text-center"><img src="images/hero.jpg" class="img-fluid" alt=""></div></div></div>
+   <div class="carousel-item"><div class="row align-items-center g-0 hero-row"><div class="col-lg-6 hero-text"><small class="green text-uppercase">Welcome to Shopery</small><h1>Fresh &amp; Healthy Organic Food</h1><a href="#" class="btn-green">Shop now →</a></div><div class="col-lg-6 text-center"><img src="images/hero.jpg" class="img-fluid" alt=""></div></div></div>
+  </div>
+  <div class="carousel-indicators dots"><button data-bs-target="#heroSlider" data-bs-slide-to="0"></button><button data-bs-target="#heroSlider" data-bs-slide-to="1" class="active"></button><button data-bs-target="#heroSlider" data-bs-slide-to="2"></button></div>
+ </div>
+ <div class="features row g-3">
+  <div class="col-6 col-lg-3 feat">🚚<div><b>Free Shipping</b><small>Free shipping on all your order</small></div></div>
+  <div class="col-6 col-lg-3 feat">🎧<div><b>Customer Support 24/7</b><small>Instant access to Support</small></div></div>
+  <div class="col-6 col-lg-3 feat">🛍<div><b>100% Secure Payment</b><small>We ensure your money is save</small></div></div>
+  <div class="col-6 col-lg-3 feat">📦<div><b>Money-Back Guarantee</b><small>30 Days Money-Back Guarantee</small></div></div>
+ </div>
+</section>
+
+<section class="container sec"><h2 class="title text-center">Featured Products</h2><div class="row g-3 product-row" data-products="Green Apple,Chanise Cabbage,Green Lettuce,Green Chili,Corn"></div>
+ <div class="row g-3 mt-4">
+  <div class="col-lg-3 col-md-6"><h3 class="h6 fw-semibold mb-3">Hot Deals</h3><div class="mini-list" data-mini="0"></div></div>
+  <div class="col-lg-3 col-md-6"><h3 class="h6 fw-semibold mb-3">Best Seller</h3><div class="mini-list" data-mini="1"></div></div>
+  <div class="col-lg-3 col-md-6"><h3 class="h6 fw-semibold mb-3">Top Rated</h3><div class="mini-list" data-mini="2"></div></div>
+  <div class="col-lg-3 col-md-6"><div class="promo text-center"><small>SUMMER SALE</small><h3>75% off</h3><a href="#" class="btn-white">Shop Now →</a><img src="images/promo.jpg" alt="Vegetables bag"></div></div>
+ </div></section>
+
+<section class="container sec"><h2 class="title text-center">Top Category</h2>
+ <div class="d-flex align-items-center gap-3"><button class="arrow d-none d-lg-flex" data-scroll="-1">←</button><div class="cat-row" id="catRow"></div><button class="arrow d-none d-lg-flex" data-scroll="1">→</button></div></section>
+
+<section class="container sec pt-0"><div class="row g-3">
+ <div class="col-lg-4"><div class="banner b1"><small>BEST DEALS</small><h3>Sale of the Month</h3><div class="timer"><span>00<small>DAYS</small></span>:<span>02<small>HOURS</small></span>:<span>18<small>MINS</small></span>:<span>46<small>SECS</small></span></div><a href="#" class="btn-white">Shop Now →</a><img src="images/b1.jpg" alt=""></div></div>
+ <div class="col-lg-4"><div class="banner b2"><small>85% FAT FREE</small><h3>Low-Fat Meat</h3><p>Started at <b class="orange">$79.99</b></p><a href="#" class="btn-white">Shop Now →</a><img src="images/b2.jpg" alt=""></div></div>
+ <div class="col-lg-4"><div class="banner b3"><small>SUMMER SALE</small><h3>100% Fresh Fruit</h3><p>Up to <span class="off">64% OFF</span></p><a href="#" class="btn-white">Shop Now →</a><img src="images/b3.jpg" alt=""></div></div>
+</div></section>
+
+<section class="container sec pt-0"><div class="d-flex justify-content-between align-items-start"><h2 class="title left">Newest Products</h2><a href="#" class="green small fw-medium mt-2">View All →</a></div><div class="row g-3 product-row" data-products="Green Appl,Chanise Cabbage,Green Lettuce,Green Chili,Corn"></div></section>
+
+<section class="testi"><div class="container"><div class="d-flex justify-content-between align-items-start"><h2 class="title left">Client Testimonial</h2><div class="d-flex gap-2"><button class="arrow sm" data-tscroll="-1">←</button><button class="arrow sm on" data-tscroll="1">→</button></div></div>
+ <div class="row g-3 mt-2" id="testi"></div><div class="dots-g"><i></i><i></i><i class="on"></i><i></i><i></i></div></div></section>
+
+<section class="container sec"><h2 class="title text-center small-title">Follow us on Instagram</h2><div class="row g-3" id="insta"></div></section>
+</main>
+
+<footer>
+ <div class="news"><div class="container d-flex flex-wrap align-items-center gap-3 py-4">
+  <a href="#" class="logo big">🌿 Ecobazar</a><div class="flex-grow-1"><b>Subcribe our Newsletter</b><br><small class="muted">Pellentesque eu nibh eget mauris congue mattis matti.</small></div>
+  <form class="subs"><input placeholder="Your email address" type="email"><button type="button" class="btn-green">Subscribe</button></form></div></div>
+ <div class="foot-dark"><div class="container"><div class="row g-4 pt-5 pb-5">
+  <div class="col-lg-3"><h5>About Shopery</h5><p class="small muted">Morbi cursus porttitor enim lobortis molestie. Duis gravida turpis dui, eget bibendum magna congue nec.</p><p class="small"><u>(219) 555-0114</u> <span class="muted">or</span> <u>Proxy@gmail.com</u></p></div>
+  <div class="col-6 col-lg-2 offset-lg-1"><h5>My Account</h5><ul><li>My Account</li><li>Order History</li><li class="text-white">Shoping Cart</li><li>Wishlist</li><li>Settings</li></ul></div>
+  <div class="col-6 col-lg-2"><h5>Helps</h5><ul><li>Contact</li><li>Faqs</li><li>Terms &amp; Condition</li><li>Privacy Policy</li></ul></div>
+  <div class="col-6 col-lg-2"><h5>Proxy</h5><ul><li>About</li><li>Shop</li><li class="text-white">Product</li><li>Products Details</li><li>Track Order</li></ul></div>
+  <div class="col-12 col-lg-2"><h5>Download our Mobile App</h5><div class="d-flex gap-2 flex-wrap"><a href="#" class="store"> App Store</a><a href="#" class="store">▶ Google play</a></div></div></div>
+  <div class="bottom d-flex flex-wrap justify-content-between align-items-center gap-3 py-4"><div class="soc"><a href="#" class="on">f</a><a href="#">t</a><a href="#">p</a><a href="#">◎</a></div><small class="muted">Ecobazar eCommerce © 2021. All Rights Reserved</small><small>Pay &nbsp; <b>VISA</b> &nbsp; discover &nbsp; 🔴 &nbsp; Secure Payment</small></div></div></div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script></body></html>
